@@ -8,7 +8,15 @@ public class Question {
     private String opt4;
     private String answer;
 
-
+    public Question(int id, String question, String opt1, String opt2, String opt4, String opt3, String answer) {
+        this.id = id;
+        this.question = question;
+        this.opt1 = opt1;
+        this.opt2 = opt2;
+        this.opt4 = opt4;
+        this.opt3 = opt3;
+        this.answer = answer;
+    }
 
     public int getId() {
         return id;
@@ -64,5 +72,18 @@ public class Question {
 
     public void setOpt4(String opt4) {
         this.opt4 = opt4;
+    }
+
+    @Override
+    public String toString() {
+        return "Question{" +
+                "id=" + id +
+                ", question='" + question + '\'' +
+                ", opt1='" + opt1 + '\'' +
+                ", opt2='" + opt2 + '\'' +
+                ", opt3='" + opt3 + '\'' +
+                ", opt4='" + opt4 + '\'' +
+                ", answer='" + answer + '\'' +
+                '}';
     }
 }
